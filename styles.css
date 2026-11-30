@@ -104,9 +104,9 @@ h2 {
 .featured-pub img {
   width: 100%;
   height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
   background: #fff;
-  border: 1px solid #e5e2dc;
-  border-radius: 2px;
 }
 
 .featured-pub .pub-title {
